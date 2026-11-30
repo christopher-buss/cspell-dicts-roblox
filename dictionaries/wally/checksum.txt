@@ -1,2 +1,2 @@
-47f95ae6ef67b86ce79c30abab2eff7fdaf3fc4a  dict/wally.txt
-60ed42150d8add2ae0000a1161ea070463c896b8  src/wally.txt
+d3e2d5de1ed31cf067e36504b8dc027605e05cc8  dict/wally.txt
+ff02c8c6e5fe3f6b2b24f2e33d31d8395de33fa8  src/wally.txt

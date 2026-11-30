@@ -496,6 +496,7 @@ flipper
 vluau
 alternativelua
 catalog
+enaltcast
 plottr
 alu
 sys
@@ -840,6 +841,8 @@ be
 self
 data
 manager
+be0olej
+networking
 bebopdevelopmentstudios
 bellaouzo
 playerstate
@@ -1323,6 +1326,8 @@ ecr
 cerebrallabs
 ceebral
 cerebral
+cfsmi
+chronocast
 cfy
 dev
 chunk
@@ -1356,7 +1361,6 @@ charlesvien
 posthog
 roblox
 charliekendle
-networking
 charliey2
 cheetiedotpy
 sound2
@@ -1971,6 +1975,9 @@ blink
 devsarim
 quran
 api
+simulator
+ui
+kit
 syncer
 devsparkle
 overture
@@ -2088,6 +2095,12 @@ donkabledoof
 element
 dontmineatnight
 tutorial
+dooougs
+plants
+server
+sync
+solar
+system
 doqedev
 repldbservice
 dosensuppe
@@ -2097,6 +2110,8 @@ cleanuputil
 typedattribute
 typedevent
 typedremote
+downzal
+hook
 dreamwire
 studio
 snack
@@ -2279,7 +2294,6 @@ elwapotedev
 clases
 emdomanus
 facet
-hook
 plinth
 tempo
 emeraldchicago
@@ -2369,6 +2383,8 @@ package
 random
 option
 ray
+re
+save
 replication
 rng
 wrapper
@@ -2510,6 +2526,7 @@ decree
 easysignal
 echo
 oak
+tread
 volt
 faito
 dayo
@@ -2667,6 +2684,7 @@ puzzle
 roblox
 proxy
 flashyiii
+sot
 swagtext
 flipbook
 labs
@@ -2714,6 +2732,7 @@ studiocomponents
 frexsim
 grid
 pack
+freyzs7
 frogger33
 froghitbox
 frost7m
@@ -3261,6 +3280,8 @@ eligibility
 illusionac
 illusion
 inputactionsystem
+illusion
+scalemanager
 imacodr
 construct
 destructcons
@@ -3294,6 +3315,7 @@ rorooms
 stator
 test
 neohotbar
+tilly
 zoneplus
 reupload
 imephrem
@@ -3371,6 +3393,9 @@ itaplyr
 ropack
 itfrxy
 kaon
+itoj14
+engineio
+socketio
 its
 a
 bit
@@ -3517,7 +3542,10 @@ transaction
 log
 jaybeemvoid
 neum
+jaylers
+fable
 jaythepro9
+legcontroller
 jdevon
 observable
 value
@@ -3838,6 +3866,7 @@ eztask
 purse
 ketasaja
 kevmp
+krf
 keyeater
 keycamera
 keyhiveproductions
@@ -4144,6 +4173,9 @@ red
 backend
 lon
 12431
+longdrives33
+drivescan
+purescan
 loomiquu
 globalstate
 lynx
@@ -4157,6 +4189,9 @@ lopjoss
 hyper
 text
 memoizer
+profilestore
+type
+fix
 replica
 wrapper
 luandungames
@@ -4271,14 +4306,24 @@ malonylua
 abbreviator
 maneetoo
 abort
+adjustment
+pool
 array
 assign
 atob
 btoa
+camera
+cframe
+color3
+datetime
+dprint
 ecmascript
 es17types
 events
+fuzzy
 globalthis
+group
+service
 instanceof
 iterate
 json
@@ -4286,19 +4331,39 @@ libjs
 luau
 signals
 luaucolors
+marketplace
+service
 noyield
 object
 os
 pipe
+policy
+service
 queuemicrotask
+roblox
+math
+run
+service
 safe
+sound
+service
 strict
 structuredclone
 thread
 pool
 tstypes
+tween
+service
 typeof
 uri
+user
+input
+service
+vec2
+vec2int16
+vec3
+vec3int16
+vibration
 weakmap
 weakref
 weakset
@@ -4629,6 +4694,9 @@ minstrix
 ancestor
 conductor
 fibre
+mintyworks
+laundry
+punchyroll
 mistrustfully
 ffox
 matter
@@ -4717,6 +4785,7 @@ logger
 zzlib
 morganosr
 replicatedstate
+morganrblx
 morgnev
 rbx
 class
@@ -4803,7 +4872,6 @@ nametags
 naithss
 custompackages
 nametakenbonk
-enaltcast
 suphisdatastoremodule
 natetcz
 natxnek
@@ -4846,7 +4914,6 @@ bunch
 eventreader
 inpact
 neonifieddev
-camera
 effects
 serializer
 smartinstance
@@ -5442,6 +5509,8 @@ nowoshire
 lazyvaluebucket
 luautypeutils
 namedsignal
+pkgtool
+test
 noxirity
 packeter
 nrobloxs
@@ -5896,6 +5965,10 @@ els
 dependencies
 stylizer
 qscythee
+centurion
+centurion
+ui
+operator
 sequenaplus
 qualadore
 quamatic
@@ -6052,6 +6125,8 @@ hindsight
 realethanplayzdev
 builder
 loggy
+realharpercode
+definepacket
 realkastien
 datasession
 reliability
@@ -6089,6 +6164,7 @@ cardinal
 cardinal
 components
 cardinallifecycles
+oceanic
 partysync
 projectilecaster
 replicator2
@@ -6163,6 +6239,9 @@ argsutils
 deltaerror
 expecct
 internalstorage
+local
+roblox
+relay
 newproxy
 percentages
 playerdatastoreservice
@@ -6542,6 +6621,7 @@ sirbepy
 cached
 profile
 photos
+controls
 date
 utils
 gravity
@@ -6620,6 +6700,8 @@ tree
 pid
 quaternion
 sequent
+server
+region
 task
 queue
 sloosh8
@@ -6867,6 +6949,7 @@ wally
 syn
 developmentlabs
 buffernet
+legmanager
 synpixel
 catppuccin
 data
@@ -7096,6 +7179,7 @@ model
 thenoobpro44
 pdata
 thepigeonsstudio
+badgeplus
 thepotato97
 thereplicatedfirst
 thesquiddev
@@ -7178,6 +7262,9 @@ tonybolivar
 lastfm
 luau
 toqc
+torekengren65
+commits
+esml
 toriumslurs
 jolt
 tpc9000
@@ -7242,6 +7329,10 @@ twrblxdevs
 profile
 manager
 vanguard
+tylaur
+clientpipe
+doglist
+serverpipe
 tyleratstarboard
 tylkokuba
 tymonmarek
@@ -7307,6 +7398,10 @@ logger
 ur
 lucky
 greentealeaf
+mock
+datastore
+mock
+memorystore
 rt
 urlrbx
 magicbladessimulator
@@ -7465,6 +7560,7 @@ vtntgaming
 vulazon
 accessory
 patcher
+boattweentyped
 leanpromise
 newsignal
 newsignaledit
@@ -7577,6 +7673,7 @@ xoifaii
 xolborgames
 fuzzy
 string
+xonae
 xopoiii
 blinkblox
 keepblox
@@ -7619,6 +7716,7 @@ notify
 my
 work
 game
+yakoplayz
 yesavnd
 yeshaiahbright
 yetanotherclown
@@ -7676,6 +7774,9 @@ rbx
 config
 zachcurtis
 easybullet
+zaidenmtz1
+offline
+earnings
 zalymo
 librarian
 operative

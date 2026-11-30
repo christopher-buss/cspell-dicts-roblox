@@ -581,6 +581,7 @@ automaticscaling
 automaticscalingenabled
 automaticsize
 autoplay
+autoplayanimatedimages
 autoplayinstudio
 autoresumesynconplaceopen
 autorig
@@ -814,6 +815,7 @@ blend
 blend1dnode
 blend2dnode
 blendsourceover
+blob
 block
 blockcast
 blocked
@@ -854,6 +856,7 @@ borderoffset
 bordersizepixel
 borderstrokeposition
 both
+bothmodes
 bottom
 bottombarsize
 bottomimage
@@ -1012,6 +1015,7 @@ cameraaltleftmousetorotate
 camerabuttonicon
 camerabuttoniconcontent
 camerabuttonposition
+camerafocusfillpercent
 cameraid
 camerakeymovesmoothing
 cameramaxzoomdistance
@@ -1019,9 +1023,11 @@ cameraminzoomdistance
 cameramode
 cameramousemultiplier
 cameranavigationmodel
+cameranavigationmodellocked
 cameraoffset
 camerapanmode
 camerarelative
+camerarotatecursorlock
 camerarotateshiftfactor
 camerashiftfactor
 cameraspeedadjustbinding
@@ -1316,6 +1322,7 @@ clientrequest
 clientrequestdata
 clientrequestdataasync
 clientserverboundaryviolation
+clientsettings
 clientshutdown
 clientstart
 clientstop
@@ -1332,6 +1339,7 @@ clipsdescendantssupportsrotation
 cliptodevicesafearea
 clocktime
 clone
+cloneforsnapshot
 close
 closeafterpublish
 closeasync
@@ -1410,6 +1418,8 @@ color3value
 colorcorrectioneffect
 colorgradingeffect
 colorhsv
+colorlutcontent
+colorlutintensity
 colormap
 colormapcontent
 colormaphasunknownpixels
@@ -1447,6 +1457,7 @@ compiletarget
 complete
 completed
 completemerge
+completerewardedvideogrant
 completion
 completionacceptancebehavior
 completionitemkind
@@ -2725,6 +2736,7 @@ filemanagerservice
 filemesh
 filepath
 filepathstring
+filepickerservice
 filesyncreplicationservice
 filesyncservice
 fill
@@ -2893,6 +2905,7 @@ forcelimitsenabled
 forcenewversion
 forceplaymodegamelocaleid
 forceplaymoderobloxlocaleid
+forcepublicserver
 forcerelativeto
 forcereloadsource
 forcesetselectionasync
@@ -2911,6 +2924,7 @@ forwardasync
 forwardinput
 forwardstatetoluaui
 four
+fpsonly
 fragmentasync
 frame
 framecount
@@ -3207,6 +3221,7 @@ getcameradevices
 getcamerastate
 getcamerayinvertvalue
 getcampaigneligibilityasync
+getcancollideondeath
 getcanmanageasync
 getcanredo
 getcanundo
@@ -3259,6 +3274,8 @@ getconfigasync
 getconfigforplayerasync
 getconnectedgamepads
 getconnectedparts
+getconnectedserverinfo
+getconnectedserverprobesnapshot
 getconnectedwires
 getconnectionbyid
 getconstraints
@@ -3292,6 +3309,7 @@ getcurrentplaybackrestartframes
 getcurrentplayers
 getcurrentstate
 getcurrentvalue
+getcurveanimationrenderedframes
 getdatainrange
 getdatasize
 getdatastore
@@ -3366,6 +3384,8 @@ getexecutingplayer
 getexpected
 getexpectedtposerotation
 getexperienceeventasync
+getextension
+getextents
 getextentssize
 getextrapolation
 getfacecolors
@@ -3579,6 +3599,7 @@ getmetadataasync
 getmetadatarow
 getmethodsofclass
 getmicdevices
+getmimetype
 getminandmaxmeshsizeacrossallfacs
 getminutesaftermidnight
 getmixertime
@@ -3593,6 +3614,7 @@ getmousebuttonspressed
 getmousedelta
 getmouselocation
 getmovevelocity
+getname
 getnamefromuseridasync
 getnames
 getnativetitlebarcontrolsposition
@@ -3778,6 +3800,7 @@ getrolesingroupasync
 getroll
 getrolloutstate
 getrootpart
+getroots
 getrootsid
 getrootvariables
 getrotationattime
@@ -3825,6 +3848,7 @@ getshoulduseluachat
 getsinglereportadinfo
 getsize
 getsizeasync
+getsizebytes
 getsizeinvoxels
 getskinnedjointnamesfromeditablemesh
 getsmoothedfinaltarget
@@ -3834,6 +3858,7 @@ getsortedmap
 getsoundmemorydata
 getsource
 getsourcecontainerbyscriptguid
+getsourceguid
 getspectrum
 getstack
 getstacktrace
@@ -4057,6 +4082,7 @@ graphicstexture
 graphicstexturecharacter
 graphictshirt
 graphoutput
+graspdistance
 grass
 grasslength
 grassname
@@ -4167,6 +4193,7 @@ hasrobloxsubscription
 hasseendeprecationdialog
 hasselectedtext
 hasskinnedmesh
+hasspawneffectplayed
 hasstatus
 hassyncedinstances
 hastag
@@ -4504,6 +4531,7 @@ insertstylerule
 insertvideo
 insertwithsceneposition
 inset
+inspect
 inspectmenu
 inspectmenuenabledchangedsignal
 inspectplayerfromhumanoiddescription
@@ -4605,6 +4633,7 @@ invokegameinvitepromptclosed
 invokeirisinvite
 invokeirisinvitepromptclosed
 invokeoptinpromptclosed
+invokeplugincommand
 invokeserver
 invokesharesheetclosed
 inward
@@ -4758,6 +4787,7 @@ isstudio
 issubscribepaused
 issuccess
 issue
+issupported
 issystemthemeavailable
 isteamcreateviewer
 isteamtest
@@ -5071,6 +5101,7 @@ levelofdetail
 lexemetype
 lifetime
 light
+lightattenuationmode
 lightcolor
 lightdirection
 lightemission
@@ -5780,6 +5811,7 @@ nonhumanoidorphaned
 noninteractable
 nonreplicatedcsgdictionaryservice
 nonstrict
+nonuniformscalecontent
 noocclusion
 noone
 nooutercagefarextendedfrommesh
@@ -5964,6 +5996,7 @@ onrecordingfinished
 onrecordingstarted
 onredo
 onresignactive
+onrewardedvideoadresult
 onsaveorpublishplacetoroblox
 onsavepromptfinished
 onsavetoroblox
@@ -5978,6 +6011,7 @@ onserverinvoke
 onserverreceivingmessage
 onsetitem
 onsharepromptfinished
+onshowrewardedvideoad
 onstart
 onstatechanged
 onstopped
@@ -6063,6 +6097,7 @@ operator
 opportunistic
 optinpromptclosed
 or
+orbit
 orbital
 order
 ordereddatastore
@@ -6329,6 +6364,8 @@ physicssteppingmethod
 physicssteptime
 physicssteptimems
 pickanimatedimagefilewithpromptasync
+pickedfile
+pickfilesasync
 pickfilewithpromptasync
 pickimagefilewithprompt
 pickmeshfilewithprompt
@@ -6429,6 +6466,7 @@ platformname
 platformstand
 platformstanding
 play
+playavatareffectasync
 playbackcompleted
 playbackloudness
 playbackregion
@@ -6451,6 +6489,7 @@ playerchatavailabilitystatuschanged
 playerchatted
 playerchattype
 playerchoice
+playerclientfeaturesresolved
 playerconnecting
 playercount
 playerdata
@@ -6500,6 +6539,7 @@ playfailed
 playing
 playlocalsound
 playonremove
+playrewardedvideoadonclient
 playserver
 playsound
 playstationonly
@@ -6940,6 +6980,7 @@ readaloud
 readandupload
 readasync
 readbufferasync
+readbytesasync
 readcapturesfromgalleryasync
 readcapturesfromgalleryresult
 readconversation
@@ -7218,6 +7259,7 @@ reportluarequirecount
 reportmenutabclose
 reportmenutabopen
 reportmultiplelogs
+reportofferdecision
 reportpartychatwindowclose
 reportpartychatwindowopen
 reportrobuxupsellstarted
@@ -7561,8 +7603,8 @@ rotate
 rotateaxis
 rotateincrement
 rotatep
-rotatescaledeformationmap
 rotatetrackball
+rotateuniformscalecontent
 rotatev
 rotation
 rotationaxisvisible
@@ -7673,7 +7715,6 @@ scaleasync
 scaledsize
 scalefactor
 scalemode
-scaleonlydeformationmap
 scaleto
 scaletophysicalsize
 scaletype
@@ -7682,6 +7723,7 @@ scalewithparentsize
 scary
 sceneanalysisservice
 scenedrawcallcount
+scenesnapshot
 scenetrianglecount
 schedulenotification
 schedulerdutycycle
@@ -7993,6 +8035,7 @@ sessionexists
 sessionid
 sessionname
 sessionservice
+sessionstorage
 sessiontimelimit
 set
 set3drenderingenabled
@@ -8038,6 +8081,7 @@ setcolor
 setcoloralpha
 setcondition
 setconditions
+setconnectedserverprobingactive
 setcontent
 setcontents
 setcontextenabled
@@ -9504,6 +9548,7 @@ unfinishedquote
 ungroup
 unhandled
 unified
+uniformscalecontent
 uninitialized
 uninstallplugin
 union
@@ -9680,6 +9725,7 @@ uservideocapturefailed
 uservideocapturestartfailed
 uservideoeligible
 usesassetinsertiondrag
+usesavatarcollider
 usescages
 usesceneoriginaspivot
 usescustomrestposelua
@@ -9880,6 +9926,7 @@ vrrotationintensity
 vrsafetybubblemode
 vrscaling
 vrservice
+vrsessionactive
 vrsessionstate
 vrsmoothrotationenabled
 vrsmoothrotationenabledcustomoption
