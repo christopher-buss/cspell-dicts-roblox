@@ -21,7 +21,7 @@
 		"lint": "pnpm run lint:fix && cspell --no-progress",
 		"lint:fix": "eslint --fix --cache",
 		"lint-ci": "eslint . && cspell --no-progress",
-		"prepare": "simple-git-hooks && turbo run prepare:dictionary",
+		"prepare": "node scripts/install-hooks.ts && turbo run prepare:dictionary",
 		"readme:generate-doc-dictionaries": "sh scripts/dictionaries.sh > dictionaries.md && eslint --fix dictionaries.md",
 		"readme:inject": "inject-markdown \"*.md\" \"dictionaries/*/README.md\" && eslint --fix \"*.md\" \"dictionaries/*/README.md\"",
 		"test": "turbo run test"
@@ -36,10 +36,8 @@
 		"inject-markdown": "catalog:dev",
 		"jiti": "catalog:dev",
 		"json5": "catalog:dev",
-		"lint-staged": "catalog:lint",
 		"pncat": "catalog:dev",
 		"shx": "catalog:dev",
-		"simple-git-hooks": "catalog:dev",
 		"tsx": "catalog:dev",
 		"turbo": "catalog:dev"
 	},

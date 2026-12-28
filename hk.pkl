@@ -1,0 +1,21 @@
+amends "hk:/Config.pkl"
+
+import "hk:/Builtins.pkl"
+
+hooks {
+    ["pre-commit"] {
+        fix = true
+        stash = "git"
+        steps {
+            ["check-merge-conflict"] = Builtins.check_merge_conflict
+            ["detect-private-key"] = Builtins.detect_private_key
+            ["check-added-large-files"] = Builtins.check_added_large_files
+            // Do not set `shell`: on Windows, `bash` can start WSL, and hk then
+            // makes batches that are too long for the Windows command line.
+            ["eslint"] {
+                glob = List("**/*")
+                fix = "eslint --fix --cache --no-warn-ignored {{files}}"
+            }
+        }
+    }
+}
