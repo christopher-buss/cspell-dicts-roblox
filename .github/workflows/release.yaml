@@ -29,12 +29,12 @@ jobs:
       - name: Build dictionaries
         run: pnpm turbo run build
 
-      - env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        name: Create release PR or publish
+      - name: Create release PR or publish
         uses: changesets/action@6a0a831ff30acef54f2c6aa1cbbc1096b066edaf # v1.7.0
         with:
           commit: "chore: version packages"
           publish: bash scripts/publish.sh
           title: "chore: version packages"
           version: pnpm version -r --no-git-checks
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

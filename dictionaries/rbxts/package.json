@@ -26,7 +26,8 @@
 	"exports": {
 		".": "./cspell-ext.json",
 		"./cspell": "./cspell-ext.json",
-		"./cspell-ext.json": "./cspell-ext.json"
+		"./cspell-ext.json": "./cspell-ext.json",
+		"./package.json": "./package.json"
 	},
 	"files": [
 		"cspell-ext.json",

@@ -1,6 +1,8 @@
 import { writeFileSync } from "node:fs";
 
 const TIMEOUT_MS = 30_000;
+const WHITESPACE = /\s+/;
+const WORD = /^\w+$/;
 
 interface ApiDumpMember {
 	Name: string;
@@ -25,7 +27,7 @@ interface ApiDump {
 	Enums: Array<ApiDumpEnum>;
 }
 
-async function getRobloxApiWords(): Promise<Set<string>> {
+async function fetchApiDump(): Promise<ApiDump> {
 	const dumpResponse = await fetch(
 		"https://raw.githubusercontent.com/MaximumADHD/Roblox-Client-Tracker/roblox/API-Dump.json",
 		{ signal: AbortSignal.timeout(TIMEOUT_MS) },
@@ -37,12 +39,16 @@ async function getRobloxApiWords(): Promise<Set<string>> {
 		);
 	}
 
-	const dump: ApiDump = await dumpResponse.json();
+	return dumpResponse.json();
+}
+
+async function getRobloxApiWords(): Promise<Set<string>> {
+	const dump = await fetchApiDump();
 	const words = new Set<string>();
 
 	function addName(name: string): void {
-		for (const token of name.trim().split(/\s+/)) {
-			if (/^\w+$/.test(token)) {
+		for (const token of name.trim().split(WHITESPACE)) {
+			if (WORD.test(token)) {
 				words.add(token.toLowerCase());
 			}
 		}

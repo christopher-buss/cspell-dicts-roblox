@@ -99,8 +99,8 @@ jobs:
       # publishing from this workflow fails OIDC token exchange (ENEEDAUTH).
       # The GITHUB_TOKEN push above doesn't trigger release.yaml either
       # (recursive-run guard), but workflow_dispatch via API is exempt.
-      - env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        if: steps.diff.outputs.changed == 'true'
+      - if: steps.diff.outputs.changed == 'true'
         name: Trigger release workflow
         run: gh workflow run release.yaml --ref main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

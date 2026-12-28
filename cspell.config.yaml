@@ -1,5 +1,6 @@
 version: "0.2"
 language: en
+
 files:
   - .github/**/*.{md,txt,yaml,yml}
   - .git/COMMIT_EDITMSG
@@ -7,20 +8,25 @@ files:
   - dictionaries/**/*.{md,txt,yaml,yml,js,tex}
   - docs/**/*.md
   - LICENSE
+
 words:
   - EDITMSG
+  - ENEEDAUTH
   - esbuild
   - isentinel
   - jiti
+  - koffi
+  - lsp
+  - npmjs
   - pncat
   - unrs
-  - lsp
+
 flagWords: []
 maxNumberOfProblems: 1000
+
 ignorePaths:
-  - .gitignore
-  - .vscode/**
-  - "*-lock.yaml"
+  - "**/.git/!(COMMIT_EDITMSG)"
+  - "**/.git/!(COMMIT_EDITMSG)/**"
   - "*.aff"
   - "*.dic"
   - "*.gz"
@@ -28,31 +34,36 @@ ignorePaths:
   - "*.log"
   - "*.snap"
   - "*.trie"
-  - "**/.git/!(COMMIT_EDITMSG)"
-  - "**/.git/!(COMMIT_EDITMSG)/**"
+  - "*-lock.yaml"
+  - .changeset
+  - .gitignore
+  - .vscode/**
+  - /package.json
   - CHANGELOG.md
   - cSpell.json
   - cspell.json
   - dictionaries/*/dict/**/*.txt
   - dictionaries/*/src/**
-  - .changeset
   - node_modules
-  - /package.json
   - snapshots/**
+
 import: []
 useGitignore: true
+
 dictionaries:
-  - software-terms
-  - roblox
-  - wally
   - rbxts
+  - roblox
+  - software-terms
+  - wally
+
 dictionaryDefinitions:
+  - name: rbxts
+    path: ./dictionaries/rbxts/dict/rbxts.txt
   - name: roblox
     path: ./dictionaries/roblox/dict/roblox.txt
   - name: wally
     path: ./dictionaries/wally/dict/wally.txt
-  - name: rbxts
-    path: ./dictionaries/rbxts/dict/rbxts.txt
+
 overrides:
   - filename: "**/package.json"
     ignoreRegExpList:
@@ -62,8 +73,10 @@ overrides:
         description: Ignore "devDependencies"
         pattern: |
           /"devDependencies": \{[^}]*?\}/g
+
 cache:
   cacheStrategy: content
   useCache: true
+
 enableFiletypes:
   - shellscript
