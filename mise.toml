@@ -5,4 +5,4 @@ _.path = [ '{{config_root}}/node_modules/.bin' ]
 [tools]
 "github:UpliftGames/wally" = "0.3.2"
 node = "lts"
-pnpm = "10.32.1"
+pnpm = "12.30.1"
