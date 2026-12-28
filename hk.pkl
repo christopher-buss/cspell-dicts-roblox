@@ -12,9 +12,9 @@ hooks {
             ["check-added-large-files"] = Builtins.check_added_large_files
             // Do not set `shell`: on Windows, `bash` can start WSL, and hk then
             // makes batches that are too long for the Windows command line.
-            ["eslint"] {
+            ["lint"] {
                 glob = List("**/*")
-                fix = "eslint --fix --cache --no-warn-ignored {{files}}"
+                fix = "isentinel-lint --fix {{files}}"
             }
         }
     }
