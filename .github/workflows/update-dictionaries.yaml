@@ -62,41 +62,29 @@ jobs:
           fi
 
       - if: steps.diff.outputs.changed == 'true'
-        name: Create changesets
+        name: Create change intents
         run: |
           PACKAGES="${{ steps.diff.outputs.packages }}"
           if [[ "$PACKAGES" == *"rbxts"* ]]; then
-            cat > .changeset/update-rbxts-$(date +%Y%m%d).md << 'CHANGESET'
-          ---
-          "@isentinel/dict-rbxts": patch
-          ---
-
-          Update rbxts word list from npm registry
-          CHANGESET
+            pnpm change --bump patch \
+              --summary "Update rbxts word list from npm registry" \
+              @isentinel/dict-rbxts
           fi
           if [[ "$PACKAGES" == *"wally"* ]]; then
-            cat > .changeset/update-wally-$(date +%Y%m%d).md << 'CHANGESET'
-          ---
-          "@isentinel/dict-wally": patch
-          ---
-
-          Update wally word list from wally index
-          CHANGESET
+            pnpm change --bump patch \
+              --summary "Update wally word list from wally index" \
+              @isentinel/dict-wally
           fi
           if [[ "$PACKAGES" == *"roblox"* ]]; then
-            cat > .changeset/update-roblox-$(date +%Y%m%d).md << 'CHANGESET'
-          ---
-          "@isentinel/dict-roblox": patch
-          ---
-
-          Update roblox word list from Roblox API dump and Luau globals
-          CHANGESET
+            pnpm change --bump patch \
+              --summary "Update roblox word list from Roblox API dump and Luau globals" \
+              @isentinel/dict-roblox
           fi
 
-      # Consume the changesets: bump versions and update changelogs.
+      # Consume the change intents: bump versions and update changelogs.
       - if: steps.diff.outputs.changed == 'true'
         name: Version packages
-        run: pnpm run version
+        run: pnpm version -r --no-git-checks
 
       - if: steps.diff.outputs.changed == 'true'
         name: Commit to main

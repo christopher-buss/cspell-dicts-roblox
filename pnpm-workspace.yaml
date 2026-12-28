@@ -6,11 +6,12 @@ publicHoistPattern:
 
 shellEmulator: true
 
+verifyDepsBeforeRun: false
+
 packages:
   - "dictionaries/*"
 catalogs:
   dev:
-    "@changesets/cli": ^2
     inject-markdown: ^4.0.0
     jiti: ^2.6.1
     json5: 2.2.3
@@ -18,7 +19,7 @@ catalogs:
     shx: ^0.4.0
     simple-git-hooks: ^2.13.1
     tsx: ^4.21.0
-    turbo: ^2
+    turbo: ^2.11.17
   lint:
     "@cspell/cspell-tools": ^9.7.0
     "@isentinel/eslint-config": ^5.0.0-beta.8
@@ -26,9 +27,14 @@ catalogs:
     eslint: ^9.10.0
     eslint-plugin-n: ^17.24.0
     eslint-plugin-pnpm: ^1.6.0
-    generator-cspell-dicts: github:streetsidesoftware/cspell-dicts#path:generator-cspell-dicts
+    generator-cspell-dicts: github:streetsidesoftware/cspell-dicts#2bfc72650b04527cad34dfec40380e0dea0100d3&path:generator-cspell-dicts
     lint-staged: ^16.4.0
-onlyBuiltDependencies:
-  - generator-cspell-dicts
-  - simple-git-hooks
-  - unrs-resolver
+allowBuilds:
+  esbuild: false
+  generator-cspell-dicts: true
+  simple-git-hooks: true
+  unrs-resolver: true
+
+versioning:
+  changelog:
+    storage: repository

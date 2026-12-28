@@ -9,6 +9,7 @@ files:
   - LICENSE
 words:
   - EDITMSG
+  - esbuild
   - isentinel
   - jiti
   - pncat

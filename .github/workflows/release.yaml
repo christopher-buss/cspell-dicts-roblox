@@ -35,5 +35,6 @@ jobs:
         uses: changesets/action@6a0a831ff30acef54f2c6aa1cbbc1096b066edaf # v1.7.0
         with:
           commit: "chore: version packages"
-          publish: npx changeset publish --access public
+          publish: bash scripts/publish.sh
           title: "chore: version packages"
+          version: pnpm version -r --no-git-checks
