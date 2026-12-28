@@ -1,5 +1,6 @@
 catalogMode: prefer
 cleanupUnusedCatalogs: true
+enableGlobalVirtualStore: true
 minimumReleaseAgeExcludePrune: true
 
 publicHoistPattern:
