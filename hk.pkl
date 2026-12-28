@@ -10,11 +10,10 @@ hooks {
             ["check-merge-conflict"] = Builtins.check_merge_conflict
             ["detect-private-key"] = Builtins.detect_private_key
             ["check-added-large-files"] = Builtins.check_added_large_files
-            // Do not set `shell`: on Windows, `bash` can start WSL, and hk then
-            // makes batches that are too long for the Windows command line.
             ["lint"] {
                 glob = List("**/*")
-                fix = "isentinel-lint --fix {{files}}"
+                stdin = "{{ files_list | join(sep='\u{0}') }}"
+                fix = "isentinel-lint --fix --files0-from -"
             }
         }
     }
