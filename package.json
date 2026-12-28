@@ -23,14 +23,8 @@
 		"lint-ci": "eslint . && cspell --no-progress",
 		"prepare": "simple-git-hooks && turbo run prepare:dictionary",
 		"readme:generate-doc-dictionaries": "sh scripts/dictionaries.sh > dictionaries.md && eslint --fix dictionaries.md",
-		"readme:inject": "inject-markdown \"*.md\" \"dictionaries/*/README.md\"",
+		"readme:inject": "inject-markdown \"*.md\" \"dictionaries/*/README.md\" && eslint --fix \"*.md\" \"dictionaries/*/README.md\"",
 		"test": "turbo run test"
-	},
-	"simple-git-hooks": {
-		"pre-commit": "pnpm lint-staged"
-	},
-	"lint-staged": {
-		"*": "eslint --fix --cache --no-warn-ignored"
 	},
 	"devDependencies": {
 		"@cspell/cspell-tools": "catalog:lint",
@@ -38,7 +32,6 @@
 		"cspell": "catalog:lint",
 		"eslint": "catalog:lint",
 		"eslint-plugin-n": "catalog:lint",
-		"eslint-plugin-pnpm": "catalog:lint",
 		"generator-cspell-dicts": "catalog:lint",
 		"inject-markdown": "catalog:dev",
 		"jiti": "catalog:dev",
@@ -50,8 +43,13 @@
 		"tsx": "catalog:dev",
 		"turbo": "catalog:dev"
 	},
-	"packageManager": "pnpm@12.30.1",
 	"engines": {
 		"node": ">=22"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.30.1"
+		}
 	}
 }

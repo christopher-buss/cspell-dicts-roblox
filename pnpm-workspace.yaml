@@ -1,15 +1,18 @@
 catalogMode: prefer
 cleanupUnusedCatalogs: true
+minimumReleaseAgeExcludePrune: true
 
 publicHoistPattern:
   - "@typescript/*"
 
 shellEmulator: true
-
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 10080
 verifyDepsBeforeRun: false
 
 packages:
   - "dictionaries/*"
+
 catalogs:
   dev:
     inject-markdown: ^4.0.0
@@ -22,18 +25,23 @@ catalogs:
     turbo: ^2.11.17
   lint:
     "@cspell/cspell-tools": ^9.7.0
-    "@isentinel/eslint-config": ^5.0.0-beta.8
+    "@isentinel/eslint-config": 9.3.0
     cspell: ^9.7.0
-    eslint: ^9.10.0
-    eslint-plugin-n: ^17.24.0
-    eslint-plugin-pnpm: ^1.6.0
+    eslint: ^10.17.0
+    eslint-plugin-n: ^18.6.0
+    # eslint-disable-next-line style/max-len -- one unbreakable specifier
     generator-cspell-dicts: github:streetsidesoftware/cspell-dicts#2bfc72650b04527cad34dfec40380e0dea0100d3&path:generator-cspell-dicts
     lint-staged: ^16.4.0
+
 allowBuilds:
   esbuild: false
   generator-cspell-dicts: true
+  koffi: false
   simple-git-hooks: true
   unrs-resolver: true
+
+configDependencies:
+  "@isentinel/pnpm-plugin-eslint-config": 9.3.0
 
 versioning:
   changelog:

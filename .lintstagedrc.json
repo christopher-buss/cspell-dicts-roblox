@@ -1,0 +1,3 @@
+{
+	"*": "eslint --fix --cache --no-warn-ignored"
+}
