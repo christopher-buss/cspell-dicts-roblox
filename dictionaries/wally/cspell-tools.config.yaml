@@ -9,5 +9,6 @@ targets:
     sources:
       - src/wally.txt
     targetDirectory: ./dict
+
 keepRawCase: false
 checksumFile: true

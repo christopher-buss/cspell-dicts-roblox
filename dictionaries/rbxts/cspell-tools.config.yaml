@@ -9,5 +9,6 @@ targets:
     sources:
       - src/rbxts.txt
     targetDirectory: ./dict
+
 keepRawCase: false
 checksumFile: true

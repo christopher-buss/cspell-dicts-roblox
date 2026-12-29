@@ -22,6 +22,8 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
       - uses: jdx/mise-action@c1ecc8f748cd28cdeabf76dab3cccde4ce692fe4 # v4.0.0
+        with:
+          install_args: github:UpliftGames/wally node pnpm
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -29,12 +31,12 @@ jobs:
       - name: Build dictionaries
         run: pnpm turbo run build
 
-      - env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        name: Create release PR or publish
+      - name: Create release PR or publish
         uses: changesets/action@6a0a831ff30acef54f2c6aa1cbbc1096b066edaf # v1.7.0
         with:
           commit: "chore: version packages"
           publish: bash scripts/publish.sh
           title: "chore: version packages"
           version: pnpm version -r --no-git-checks
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

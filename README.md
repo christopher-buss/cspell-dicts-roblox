@@ -21,6 +21,11 @@ Each dictionary is its own package. See `README.md` in each directory.
 
 Please fork this repository to add new dictionaries.
 
+## Development
+
+Run `mise install`, then `pnpm install`. The second command also installs a
+pre-commit hook, which runs ESLint on the staged files.
+
 ## Acknowledgements
 
 > Thanks to

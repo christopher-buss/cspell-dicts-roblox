@@ -13,7 +13,7 @@ interface GitTreeResponse {
 	truncated: boolean;
 }
 
-async function getAllPackages(): Promise<Array<string>> {
+async function fetchTree(): Promise<Array<GitTreeEntry>> {
 	const url = `https://api.github.com/repos/${WALLY_INDEX_REPO}/git/trees/main?recursive=1`;
 	const response = await fetch(url, {
 		headers: { Accept: "application/vnd.github.v3+json" },
@@ -30,13 +30,18 @@ async function getAllPackages(): Promise<Array<string>> {
 		throw new Error("GitHub tree response was truncated — cannot produce a complete word list");
 	}
 
-	const names = new Set<string>();
-	for (const entry of data.tree) {
-		if (entry.type !== "blob") {
-			continue;
-		}
+	return data.tree;
+}
 
-		if (entry.path.endsWith("owners.json") || entry.path.endsWith("config.json")) {
+async function getAllPackages(): Promise<Array<string>> {
+	const tree = await fetchTree();
+	const names = new Set<string>();
+	for (const entry of tree) {
+		if (
+			entry.type !== "blob" ||
+			entry.path.endsWith("owners.json") ||
+			entry.path.endsWith("config.json")
+		) {
 			continue;
 		}
 
@@ -46,10 +51,12 @@ async function getAllPackages(): Promise<Array<string>> {
 		}
 
 		const [scope, packageName] = parts;
-		if (scope && packageName) {
-			names.add(scope);
-			names.add(packageName);
+		if (!scope || !packageName) {
+			continue;
 		}
+
+		names.add(scope);
+		names.add(packageName);
 	}
 
 	return [...names];

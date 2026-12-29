@@ -19,18 +19,12 @@
 		"check-spelling": "cspell",
 		"create-dictionary": "generator-cspell-dicts",
 		"lint": "pnpm run lint:fix && cspell --no-progress",
-		"lint:fix": "eslint --fix --cache",
-		"lint-ci": "eslint . && cspell --no-progress",
-		"prepare": "simple-git-hooks && turbo run prepare:dictionary",
-		"readme:generate-doc-dictionaries": "sh scripts/dictionaries.sh > dictionaries.md && eslint --fix dictionaries.md",
-		"readme:inject": "inject-markdown \"*.md\" \"dictionaries/*/README.md\"",
+		"lint:fix": "isentinel-lint --fix",
+		"lint-ci": "isentinel-lint && cspell --no-progress",
+		"prepare": "node scripts/install-hooks.ts && turbo run prepare:dictionary",
+		"readme:generate-doc-dictionaries": "sh scripts/dictionaries.sh > dictionaries.md && isentinel-lint --fix dictionaries.md",
+		"readme:inject": "inject-markdown \"*.md\" \"dictionaries/*/README.md\" && isentinel-lint --fix \"*.md\" \"dictionaries/*/README.md\"",
 		"test": "turbo run test"
-	},
-	"simple-git-hooks": {
-		"pre-commit": "pnpm lint-staged"
-	},
-	"lint-staged": {
-		"*": "eslint --fix --cache --no-warn-ignored"
 	},
 	"devDependencies": {
 		"@cspell/cspell-tools": "catalog:lint",
@@ -38,20 +32,22 @@
 		"cspell": "catalog:lint",
 		"eslint": "catalog:lint",
 		"eslint-plugin-n": "catalog:lint",
-		"eslint-plugin-pnpm": "catalog:lint",
 		"generator-cspell-dicts": "catalog:lint",
 		"inject-markdown": "catalog:dev",
 		"jiti": "catalog:dev",
 		"json5": "catalog:dev",
-		"lint-staged": "catalog:lint",
 		"pncat": "catalog:dev",
 		"shx": "catalog:dev",
-		"simple-git-hooks": "catalog:dev",
 		"tsx": "catalog:dev",
 		"turbo": "catalog:dev"
 	},
-	"packageManager": "pnpm@12.30.1",
 	"engines": {
 		"node": ">=22"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.30.1"
+		}
 	}
 }
